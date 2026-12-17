@@ -246,7 +246,7 @@ export const certificationsData: Certification[] = [
 export const contactInfo: ContactInfo = {
   location: "Lahore, Pakistan",
   phone: "+92 314 4345078",
-  email: "hafizabdullah4515069@gmail.com",
+  email: "contact@abdullahyousaf.me",
   github: "https://github.com/Professor-Abdullah",
   linkedin: "https://linkedin.com/in/muhammad-yousuf-9388753a0",
   instagram: "https://www.instagram.com/2be_abdullah",
