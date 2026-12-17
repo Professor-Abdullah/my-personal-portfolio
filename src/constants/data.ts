@@ -248,7 +248,7 @@ export const contactInfo: ContactInfo = {
   phone: "+92 314 4345078",
   email: "contact@abdullahyousaf.me",
   github: "https://github.com/Professor-Abdullah",
-  linkedin: "https://linkedin.com/in/muhammad-yousuf-9388753a0",
+  linkedin: "https://www.linkedin.com/in/hafiz-abdullah-9388753a0/",
   instagram: "https://www.instagram.com/2be_abdullah",
   facebook: "https://www.facebook.com/profile.php?id=100058474064645",
   whatsapp: "https://wa.me/923144345078"
